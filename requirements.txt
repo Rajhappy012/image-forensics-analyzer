@@ -1,0 +1,4 @@
+Pillow>=10.0.0
+pillow-heif>=0.14.0
+folium>=0.14.0
+rich>=13.0.0
